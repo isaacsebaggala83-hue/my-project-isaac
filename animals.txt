@@ -8,3 +8,5 @@ Rhinoceros
 Cheetah
 Gorilla
 Crocodile
+Dog
+Cow
