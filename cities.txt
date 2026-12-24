@@ -10,3 +10,6 @@ Liverpool
 Manchester
 Milan
 Rome
+Paris
+Tokyo
+Beijing
