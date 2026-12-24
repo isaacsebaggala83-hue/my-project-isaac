@@ -10,3 +10,6 @@ Gorilla
 Crocodile
 Dog
 Cow
+Tiger
+Deer
+Warthhog
